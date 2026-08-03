@@ -1,6 +1,12 @@
 # dependencies (bun install)
 node_modules
 
+# build
+weather.exe
+
+# app data (generated at runtime)
+weather-data.json
+
 # output
 out
 dist
@@ -32,3 +38,5 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Finder (MacOS) folder config
 .DS_Store
+
+
